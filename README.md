@@ -1,5 +1,7 @@
 # Battery Test Insights
 
+**Battery test telemetry analytics for engineers working with time-series measurements.** [Explore the synthetic sample report](https://faresnov.com/open-source/battery-demo).
+
 [![Automated release](https://github.com/faresnov/battery-test-insights/actions/workflows/release.yml/badge.svg)](https://github.com/faresnov/battery-test-insights/actions/workflows/release.yml) [![Releases](https://img.shields.io/github/v/release/faresnov/battery-test-insights?include_prereleases)](https://github.com/faresnov/battery-test-insights/releases)
 
 An independent Python demonstration of descriptive telemetry analytics, built with **fictional** data. It does not use company test sequences, calibration values, proprietary specifications, real test records or internal validation procedures.
@@ -34,3 +36,10 @@ Fares Al-Shubeilat · [faresnov.com](https://faresnov.com) · MIT
 - [Contributing](CONTRIBUTING.md)
 
 Current source version: **v0.2.0**.
+
+## Explore related projects
+
+- [Shopfloor Insights](https://github.com/faresnov/shopfloor-insights) — Local manufacturing test and yield analytics
+- [Torque & Angle Analytics](https://github.com/faresnov/torque-angle-analytics) — Measurement and limit checks
+
+[All projects and visual demos](https://faresnov.com/#open-source) · [Report an issue](https://github.com/faresnov/battery-test-insights/issues) · [Contribution guide](CONTRIBUTING.md). Please use only fictional reproductions when filing issues.
