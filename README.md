@@ -43,3 +43,7 @@ Current source version: **v0.2.0**.
 - [Torque & Angle Analytics](https://github.com/faresnov/torque-angle-analytics) — Measurement and limit checks
 
 [All projects and visual demos](https://faresnov.com/#open-source) · [Report an issue](https://github.com/faresnov/battery-test-insights/issues) · [Contribution guide](CONTRIBUTING.md). Please use only fictional reproductions when filing issues.
+
+## Faresnov Engineering ecosystem
+
+Part of [Faresnov Engineering](https://faresnov.com/engineering), an independent collection of practical open-source analysis tools. Use [Shopfloor Insights](https://github.com/faresnov/shopfloor-insights) for manufacturing test-attempt yield and independently measured OEE/SPC; this toolkit focuses on telemetry integration and coverage. Inputs remain separate. See the [software catalog](https://faresnov.com/engineering) for repositories, demos and tutorials.
