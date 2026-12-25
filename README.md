@@ -4,6 +4,14 @@
 
 [![Automated release](https://github.com/faresnov/battery-test-insights/actions/workflows/release.yml/badge.svg)](https://github.com/faresnov/battery-test-insights/actions/workflows/release.yml) [![Releases](https://img.shields.io/github/v/release/faresnov/battery-test-insights?include_prereleases)](https://github.com/faresnov/battery-test-insights/releases)
 
+## Start here
+
+[Product overview and worked example](https://faresnov.com/software/battery-test-insights) · [Versioned release v0.2.0](https://github.com/faresnov/battery-test-insights/releases/tag/v0.2.0) · [Technical guide](docs/ENGINEERING_GUIDE.md) · [Explore sample report](https://faresnov.com/open-source/battery-demo)
+
+**Documented fictional example:** Constant voltage: **4 V** · Constant current: **2 A** · Accepted 5 s interval: **0.002778 Ah** · Accepted 5 s interval: **0.011111 Wh**.
+
+A five-second interval at 4 V and 2 A has the arithmetic results above. In the documented synthetic exercise, a 15-second gap is excluded at a 10-second threshold.
+
 An independent Python demonstration of descriptive telemetry analytics, built with **fictional** data. It does not use company test sequences, calibration values, proprietary specifications, real test records or internal validation procedures.
 
 ## What it demonstrates
@@ -42,8 +50,12 @@ Current source version: **v0.2.0**.
 - [Shopfloor Insights](https://github.com/faresnov/shopfloor-insights) — Local manufacturing test and yield analytics
 - [Torque & Angle Analytics](https://github.com/faresnov/torque-angle-analytics) — Measurement and limit checks
 
-[All projects and visual demos](https://faresnov.com/#open-source) · [Report an issue](https://github.com/faresnov/battery-test-insights/issues) · [Contribution guide](CONTRIBUTING.md). Please use only fictional reproductions when filing issues.
+[All ten software projects and worked examples](https://faresnov.com/engineering#catalog) · [Report an issue](https://github.com/faresnov/battery-test-insights/issues) · [Contribution guide](CONTRIBUTING.md). Please use only fictional reproductions when filing issues.
 
 ## Faresnov Engineering ecosystem
 
 Part of [Faresnov Engineering](https://faresnov.com/engineering), an independent collection of practical open-source analysis tools. Use [Shopfloor Insights](https://github.com/faresnov/shopfloor-insights) for manufacturing test-attempt yield and independently measured OEE/SPC; this toolkit focuses on telemetry integration and coverage. Inputs remain separate. See the [software catalog](https://faresnov.com/engineering) for repositories, demos and tutorials.
+
+## Cite this software
+
+Al-Shubeilat, F. (2026). *Battery Test Insights* (v0.2.0) [Computer software]. [Versioned source release](https://github.com/faresnov/battery-test-insights/releases/tag/v0.2.0). Use [CITATION.cff](CITATION.cff) and [ORCID 0009-0005-3147-0691](https://orcid.org/0009-0005-3147-0691) to identify the author and exact version. No DOI is asserted for this release.
