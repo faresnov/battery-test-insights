@@ -5,6 +5,7 @@ type: software
 authors:
   - given-names: Fares
     family-names: Al-Shubeilat
+    orcid: "https://orcid.org/0009-0005-3147-0691"
 repository-code: "https://github.com/faresnov/battery-test-insights"
 url: "https://faresnov.com/engineering"
 license: MIT
