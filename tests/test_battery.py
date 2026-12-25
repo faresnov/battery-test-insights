@@ -26,4 +26,16 @@ class TestTelemetry(unittest.TestCase):
             self.assertEqual(len(report["runs"]),3)
             self.assertEqual(report["invalid_rows"],0)
             self.assertEqual(report["runs"][1]["gaps"],1)
+    def test_directional_integral_and_finite_threshold(self):
+        p,n=b.split_integral(-2,2,4)
+        self.assertAlmostEqual(p,2/3600)
+        self.assertAlmostEqual(n,2/3600)
+        with tempfile.TemporaryDirectory() as d:
+            sample=Path(d)/"demo.csv"; report=Path(d)/"report.html"
+            b.generate(sample)
+            with self.assertRaises(ValueError): b.summarize(sample,float("nan"))
+            result=b.summarize(sample)
+            self.assertEqual(len(result["runs"][1]["excluded_intervals"]),1)
+            b.render(result,report)
+            self.assertIn("Excluded intervals",report.read_text(encoding="utf-8"))
 if __name__=="__main__":unittest.main()

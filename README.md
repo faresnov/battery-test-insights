@@ -1,5 +1,7 @@
 # Battery Test Insights
 
+[![Automated release](https://github.com/faresnov/battery-test-insights/actions/workflows/release.yml/badge.svg)](https://github.com/faresnov/battery-test-insights/actions/workflows/release.yml) [![Releases](https://img.shields.io/github/v/release/faresnov/battery-test-insights?include_prereleases)](https://github.com/faresnov/battery-test-insights/releases)
+
 An independent Python demonstration of descriptive telemetry analytics, built with **fictional** data. It does not use company test sequences, calibration values, proprietary specifications, real test records or internal validation procedures.
 
 ## What it demonstrates
@@ -23,3 +25,12 @@ CSV format: run_id,elapsed_s,voltage_v,current_a,temperature_c. Positive current
 The synthetic generator is a software fixture, not a charge/discharge protocol. The tool cannot establish battery safety, reliability, acceptance or suitability for service. No connection to hardware is implemented.
 
 Fares Al-Shubeilat · [faresnov.com](https://faresnov.com) · MIT
+
+## Versioned release & technical guide
+
+- [Download source releases](https://github.com/faresnov/battery-test-insights/releases)
+- [Engineering tutorial and input/output reference](docs/ENGINEERING_GUIDE.md)
+- [Changelog](CHANGELOG.md)
+- [Contributing](CONTRIBUTING.md)
+
+Current source version: **v0.2.0**.
