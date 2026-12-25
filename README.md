@@ -1,2 +1,25 @@
-# battery-test-insights
-Independent Python battery telemetry analytics demo: signed energy integration, data-gap detection and synthetic fixtures.
+# Battery Test Insights
+
+An independent Python demonstration of descriptive telemetry analytics, built with **fictional** data. It does not use company test sequences, calibration values, proprietary specifications, real test records or internal validation procedures.
+
+## What it demonstrates
+- Parse generic time-stamped voltage, current and temperature readings
+- Count duplicate timestamps and invalid rows
+- Detect missing intervals without silently integrating across them
+- Calculate signed ampere-hours and watt-hours using trapezoidal integration
+- Report duration, coverage, and observed voltage/temperature extrema
+
+## Quick start
+Python 3.10+; uses only the standard library.
+
+```sh
+python battery.py generate synthetic.csv
+python battery.py summarize synthetic.csv --output summary.json
+python -m unittest discover -s tests
+```
+
+CSV format: run_id,elapsed_s,voltage_v,current_a,temperature_c. Positive current has a positive mathematical integral; use your own documented sign convention when analyzing authorized records. The first valid reading at a duplicated timestamp is retained. Intervals longer than the configurable analysis gap threshold are excluded from integration. The threshold is a missing-data convention, **not a cell or pack safety parameter**.
+
+The synthetic generator is a software fixture, not a charge/discharge protocol. The tool cannot establish battery safety, reliability, acceptance or suitability for service. No connection to hardware is implemented.
+
+Fares Al-Shubeilat · [faresnov.com](https://faresnov.com) · MIT

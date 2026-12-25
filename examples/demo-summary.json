@@ -1,0 +1,52 @@
+{
+  "context": "Analysis-only demo; no safety or product acceptance inference.",
+  "invalid_rows": 0,
+  "gap_threshold_s": 10,
+  "runs": [
+    {
+      "run_id": "SIM-01",
+      "samples": 60,
+      "duplicate_timestamps": 0,
+      "gaps": 0,
+      "duration_s": 177.0,
+      "integrated_s": 177.0,
+      "coverage_pct": 100.0,
+      "signed_ah": 0.054126,
+      "signed_wh": 0.190185,
+      "voltage_min_v": 3.41919,
+      "voltage_max_v": 3.60016,
+      "temperature_min_c": 21.9835,
+      "temperature_max_c": 22.8943
+    },
+    {
+      "run_id": "SIM-02",
+      "samples": 60,
+      "duplicate_timestamps": 0,
+      "gaps": 1,
+      "duration_s": 192.0,
+      "integrated_s": 174.0,
+      "coverage_pct": 90.62,
+      "signed_ah": 0.05329,
+      "signed_wh": 0.18719,
+      "voltage_min_v": 3.41648,
+      "voltage_max_v": 3.60006,
+      "temperature_min_c": 21.992,
+      "temperature_max_c": 22.8962
+    },
+    {
+      "run_id": "SIM-03",
+      "samples": 60,
+      "duplicate_timestamps": 0,
+      "gaps": 0,
+      "duration_s": 177.0,
+      "integrated_s": 177.0,
+      "coverage_pct": 100.0,
+      "signed_ah": 0.054211,
+      "signed_wh": 0.190412,
+      "voltage_min_v": 3.41793,
+      "voltage_max_v": 3.60513,
+      "temperature_min_c": 21.9585,
+      "temperature_max_c": 22.9177
+    }
+  ]
+}

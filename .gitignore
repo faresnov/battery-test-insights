@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+synthetic.csv
+summary.json
+.venv/
