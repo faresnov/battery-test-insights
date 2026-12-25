@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software in your work, please cite it using this metadata."
+title: "Battery Test Insights"
+type: software
+authors:
+  - given-names: Fares
+    family-names: Al-Shubeilat
+repository-code: "https://github.com/faresnov/battery-test-insights"
+url: "https://faresnov.com/engineering"
+license: MIT
+version: "0.2.0"
